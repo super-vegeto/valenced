@@ -1,0 +1,15 @@
+{
+  "id": "valenced.live-translator",
+  "name": "Live Translator",
+  "description": "Translates outgoing messages before they are sent and shows incoming messages in your language.",
+  "author": {
+    "name": "andrew.html",
+    "links": [
+      {
+        "url": "https://github.com/Andrew-dll/LiveTranslator",
+        "title": "Vencord plugin"
+      }
+    ]
+  },
+  "icon": "PuzzlePieceIcon"
+}
